@@ -1,0 +1,11 @@
+# Local build scratch only
+/tmp/
+/build-cache/
+/out/
+artifacts/*.vhdx
+
+# Editor/OS noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,2 @@
+artifacts/bzImage-* filter=lfs diff=lfs merge=lfs -text
+artifacts/*.vhdx.part-* filter=lfs diff=lfs merge=lfs -text
