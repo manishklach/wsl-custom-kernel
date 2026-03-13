@@ -6,6 +6,7 @@ This release captures a full Windows-first workflow for building and booting a c
 
 - built from Microsoft's `WSL2-Linux-Kernel` repository
 - matched the running WSL kernel line using branch `user/chessturo/6.6.87.2`
+- pinned the exact source repository in the project layout for reproducibility
 - produced and checked in a bootable custom kernel image:
   - `6.6.87.2-microsoft-standard-WSL2+`
 - produced a WSL-compatible `modules.vhdx`

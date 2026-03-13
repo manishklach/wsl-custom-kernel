@@ -26,6 +26,7 @@ Reproducible WSL2 custom kernel workflow for Windows using Microsoft's WSL kerne
 - checked-in custom WSL kernel image
 - checked-in split modules VHDX parts for GitHub compatibility
 - source and running kernel config snapshots
+- pinned kernel source submodule reference
 - build script for Ubuntu on WSL
 - activation and rollback scripts for Windows PowerShell
 - detailed docs for build, boot, verification, rollback, and publishing
@@ -48,6 +49,7 @@ Reproducible WSL2 custom kernel workflow for Windows using Microsoft's WSL kerne
 - [docs/RELEASE_NOTES.md](C:/Users/ManishKL/Documents/Playground/wsl-custom-kernel/docs/RELEASE_NOTES.md)
 - [artifacts](C:/Users/ManishKL/Documents/Playground/wsl-custom-kernel/artifacts)
 - [configs](C:/Users/ManishKL/Documents/Playground/wsl-custom-kernel/configs)
+- [source](C:/Users/ManishKL/Documents/Playground/wsl-custom-kernel/source)
 - [scripts](C:/Users/ManishKL/Documents/Playground/wsl-custom-kernel/scripts)
 
 ## Quick Start
@@ -82,6 +84,10 @@ Expected output:
 ## Important Note
 
 This workflow uses Microsoft's WSL kernel tree. A plain upstream Linux `defconfig` kernel is not the right first target if your goal is to boot WSL successfully.
+
+## Source Note
+
+The exact kernel source is pinned in the repo as a submodule reference at `source/WSL2-Linux-Kernel`. Because this kernel tree does not check out cleanly onto this Windows NTFS workspace, initialize and use that submodule from WSL when you need the full source tree on disk.
 
 ## GitHub Artifact Note
 

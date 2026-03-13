@@ -10,6 +10,7 @@ Highlights:
 
 - built a custom WSL kernel from Microsoft's `WSL2-Linux-Kernel` repository
 - matched the running WSL kernel line with branch `user/chessturo/6.6.87.2`
+- pinned the upstream source repository in the project as a submodule reference
 - produced a bootable custom kernel image:
   - `6.6.87.2-microsoft-standard-WSL2+`
 - packaged kernel modules into a WSL-compatible `modules.vhdx`

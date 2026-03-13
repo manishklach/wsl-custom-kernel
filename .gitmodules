@@ -1,0 +1,4 @@
+[submodule "source/WSL2-Linux-Kernel"]
+	path = source/WSL2-Linux-Kernel
+	url = https://github.com/microsoft/WSL2-Linux-Kernel.git
+	branch = user/chessturo/6.6.87.2

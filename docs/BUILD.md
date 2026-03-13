@@ -21,6 +21,10 @@ Branch used:
 
 - `user/chessturo/6.6.87.2`
 
+Pinned in this repository as:
+
+- `source/WSL2-Linux-Kernel`
+
 ## Packages Installed In Ubuntu
 
 ```bash
@@ -35,6 +39,13 @@ mkdir -p ~/wsl-kernel-work
 cd ~/wsl-kernel-work
 git clone --depth 1 --branch user/chessturo/6.6.87.2 https://github.com/microsoft/WSL2-Linux-Kernel.git
 cd WSL2-Linux-Kernel
+```
+
+If you cloned this GitHub repo first, you can instead initialize the pinned source submodule from WSL:
+
+```bash
+git submodule update --init --recursive
+cd source/WSL2-Linux-Kernel
 ```
 
 ## Build The Kernel
